@@ -1,0 +1,10 @@
+import csv
+
+# Generate dataset and save to CSV
+with open("dataset.csv", "w", newline="") as f:
+    writer = csv.writer(f)
+    writer.writerow(["key", "value"])  # header
+    for i in range(1000):
+        writer.writerow([f'k{i}', f'value{i}'])
+
+print("✅ dataset.csv created with 1000 entries")
